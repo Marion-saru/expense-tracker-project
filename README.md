@@ -7,6 +7,7 @@ A command-line python application that allows users to log in their expenses, tr
 - `Add new expenses` with name, category, amount, date and description.
 - `View a list of your expenses` with options to filter by either category or date.
 - `Get spending summaries` like top category and totals.
+- `Search for expenses` by keyword, category or date range.
 - Operate the tracker in an interactive menu-driven mode or execute commands directly from the command line.
 - Built with Python, SQLite, SQLAlchemy ORM, and Pipenv
 
