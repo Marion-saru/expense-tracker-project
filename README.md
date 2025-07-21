@@ -84,6 +84,9 @@ Listing expenses
 Summarizing expenses
 ![image4](./screenshots/image4.png)
 
+Searching for expenses
+![image5](./screenshots/image5.png)
+
 ## 📁Project Structure
 ```
 expense-tracker-marion-maghanga/

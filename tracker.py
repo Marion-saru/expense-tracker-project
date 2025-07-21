@@ -2,6 +2,7 @@ import sys
 from commands import add, list as list_command, summary, search
 from db.database import initialize_db
 
+
 def interactive_mode():
     """Run the interactive menu"""
 
