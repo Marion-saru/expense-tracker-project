@@ -3,11 +3,6 @@ from db.database import SessionLocal
 from models.expense import Expense
 from tabulate import tabulate
 
-#Provides expense summary functionality including:
-# - Total spending calculations
-# - Category breakdowns
-# - Monthly summaries
-
 def retrieve_expenses_for_summary(session, month=None, category=None):
     query = session.query(Expense)
     

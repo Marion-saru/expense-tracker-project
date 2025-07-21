@@ -7,6 +7,8 @@ def interactive_mode():
 
     while True:
         print("\nPersonal Expense Tracker")
+        print("------------------------")
+        print("Main Menu")
         print("1. Add Expense")
         print("2. List Expenses")
         print("3. Summary")
