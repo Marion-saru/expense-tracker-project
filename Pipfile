@@ -15,6 +15,7 @@ tracker = "python tracker.py"
 add-expense = "python tracker.py add"
 list-expenses = "python tracker.py list"
 summary = "python tracker.py summary"
+search = "python tracker.py search"
 init-db = "python init_db.py"
 
 [requires]
